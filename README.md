@@ -37,7 +37,7 @@ Durante o desenvolvimento deste projeto foram praticados conceitos como:
 
 ## Demonstração
 
-[Acessar o site](https://vieirahat.github.io/Site-est-tico-pizzariaa/)
+[Acessar o site](https://vieirahat.github.io/Website-pizzaria/)
 
 ## Autor
 
