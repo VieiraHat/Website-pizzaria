@@ -3,167 +3,62 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pizzaria Novo Sabor</title>
-    <link rel="stylesheet" href="CSS/style.css">
-    
+    <title>Feedback | Pizzaria Mais Sabor</title>
+    <meta name="theme-color" content="#14171c">
+    <link rel="icon" href="../IMG/logo-removebg-preview.png">
+    <link rel="stylesheet" href="../CSS/style.css">
 </head>
 <body>
-<header>
-    <div class="logo"><img src="IMG/logo-removebg-preview.png" alt="Logo da pizzaria">
-    </div>
-    <h1 id="novo"> Pizzaria Mais Sabor </h1>
-       
-</header>
-<nav>
+    <header class="topbar">
+        <div class="container">
+            <a class="brand" href="../index.html">
+                <img src="../IMG/logo-removebg-preview.png" alt="Logo da Pizzaria Mais Sabor" width="52" height="52">
+                <span>Mais Sabor</span>
+            </a>
+            <nav class="menu" aria-label="Navegação principal">
+                <a href="../index.html">← Voltar ao site</a>
+            </nav>
+        </div>
+    </header>
 
- <a href="#promoções">Promoções</a> <a href="#cardapio">Cardápio</a> <a href="#contato">Contato</a>
+    <main class="section">
+        <div class="container">
+            <h1 class="section-title">Seção de feedback</h1>
+            <p class="section-lead">Sua opinião nos ajuda a melhorar. Conte como foi sua experiência.</p>
 
-</nav>
-<main>
-<section class="sobre">
-    <h1 class="title">Sobre nossa pizzaria</h1>
-    <div id="txt"><p class="nome2">A Pizzaria Mais Sabor é um restaurante especializado em oferecer pizzas de alta qualidade com ingredientes selecionados e preparo artesanal. A proposta da pizzaria é unir tradição e inovação, trazendo receitas clássicas ao lado de sabores exclusivos que agradam diferentes tipos de clientes. O ambiente da pizzaria é pensado para ser acolhedor e familiar, ideal tanto para encontros entre amigos quanto para refeições em família. Além das pizzas salgadas tradicionais, como calabresa e mussarela, a casa também oferece opções especiais e pizzas doces, ampliando o cardápio e atendendo a diversos gostos. Outro diferencial da Pizzaria Mais Sabor é o cuidado com o atendimento e com a experiência do cliente. Desde o preparo da massa até a finalização das pizzas, tudo é feito buscando garantir sabor, qualidade e satisfação para quem visita o estabelecimento.</p>
-</div>
-</section>
+            <form class="form-card" id="feedback">
+                <label for="reclamacao">Você possui uma reclamação?</label>
+                <textarea id="reclamacao" name="reclamacao" placeholder="Digite sua reclamação"></textarea>
 
-<div class="line"></div>
-<section class="pizzaria">
-    <h1 class="title">Nossa pizzaria</h1>
-    <div class="galeria">
-    <img src="IMG/pizzaria1.jpeg" alt="Pizzaria 1">
-    <img src="IMG/pizzaria2.jpeg" alt="Pizzaria 2">
-    <img src="IMG/pizzaria3.jpeg" alt="Pizzaria 3">
-    <img src="IMG/pizzaria4.jpeg" alt="Pizzaria 4">
-    </div>
-  
-</section>
+                <label for="experiencia">Teve uma boa experiência ao utilizar nosso site?</label>
+                <textarea id="experiencia" name="experiencia" placeholder="Conte como foi sua experiência"></textarea>
 
-<div class="line"></div>
+                <label for="recomendacao">Você possui uma recomendação?</label>
+                <textarea id="recomendacao" name="recomendacao" placeholder="Digite sua recomendação"></textarea>
 
-<section id="promoções" class="promocoes">
-<h1 class="title">promoções do dia</h1>
-<div class="pizzas">
-<div class="pizza">
-<h3 class="nome">A pizza Mais sabor</h3>
-<div class="imgpz"><img src="IMG/casa1.png" alt="pizza da casa"></div>
-    
-<p class="nome2">Pizza portuguesa+Toque da casa</p>
-<p class="prc">R$32,99</p>
+                <button class="btn btn-primary" type="submit">Enviar</button>
+                <p class="form-thanks" id="obrigado" hidden>Obrigado pelo seu feedback!</p>
+                <p class="form-note">Formulário demonstrativo: as respostas não são enviadas nem salvas.</p>
+            </form>
+        </div>
+    </main>
 
-</div>
- <div class="pizza">
-<h3 class="nome">Marguerita</h3>
-<div class="imgpz"><img src="IMG/marg-Photoroom.png" alt="pizza da casa"></div>
-    
-<p class="nome2">Muçarela,Molho de tomate,Manjericão</p>
-<p class="prc">R$29,99</p>
-</div>
-</div>
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 Pizzaria Mais Sabor · Projeto fictício de estudo.</p>
+        </div>
+    </footer>
 
-
-</section>
-<div class="line"></div>
-
-<section id="cardapio">
-   
-    <h1 class="title">Cardápio </h1>
-    
-    <h2 id="salgadas">Pizzas salgadas</h2>
-     <div class="pizzas">        
-     <div class="pizza">
+    <script>
         
-        <h3 class="nome">Calabresa </h3>
-          
-        <div class="imgpz">
-        <img src="IMG/calabresa-Photoroom.png" alt="">
-        </div>
-        <p class="nome2"> molho de tomate, queijo,calabresa</p>
-        <p class="prc">R$ 35,99 </p>
-              
-    </div>
-        <div class="pizza">
-            <h3 class="nome">  Muçarela </h3>
-              
-            <div class="imgpz">
-            <img src="IMG/muçarela2-Photoroom.png" alt="">
-            </div>
-            <p class="nome2">molho de tomate, queijo, orégano </p>
-                
-            <p class="prc"> R$ 35,99</p>
-               
-        </div>
-            <div class="pizza">
-                <h3 class="nome">Frango com catupiry </h3>
-                    
-                <div class="imgpz">
-                <img src="IMG/frango2-Photoroom.png" alt="">
-                </div>
-                <p class="nome2">molho de tomate, frango, catupiry, massa da casa</p>
-                    
-                <p class="prc"> R$ 39,99 </p>
-                   
-            </div>
+        const formulario = document.getElementById("feedback");
+        const obrigado = document.getElementById("obrigado");
 
-            </div>
-        </div>
-    </div>
-        <div id="line2"></div>
-        <h2 id="doces">Pizzas doces</h2>
-        <div class="pizzas">
-        <div class="pizzad">
-            
-
-            <h3 class="nome">Chocolate com caramelo</h3>
-        
-        <div class="imgpz"><img src="IMG/chocolate-Photoroom.png" alt="pizza de chocolate"></div>
-
-        <p class="prc">R$ 49,99</p>
-            
-        </div>
-
-        <div class="pizzad">
-            <h3 class="nome">Nutella com morango</h3>
-                
-            <div class="imgpz"><img src="IMG/morango1-Photoroom.png" alt="pizza de morango"> </div>
-            
-            <p class="prc"> R$ 49,99</p>
-               
-        </div>
-
-            <div class="pizzad">
-                <h3 class="nome"> Banana caramelizada</h3>
-                   
-                
-                <div class="imgpz">
-                <img src="IMG/banana2-Photoroom.png" alt="pizza de banana">
-                </div>
-                <p class="prc">R$ 49,99</p>
-                    
-            </div>
-
-        </div>
-
-
-    </div>
-</div>
-
-</section>
-
-<section id="contato">
-
-    <h1 class="nome">Nosso contato  </h1>
-         
-    <p class="nome2"> Telefone:(85) 9837-7837<br>
-        Instagram: @Pizzaria_Mais-SaborOFC </p>
-
-
-</section>
-</main>
-<footer id="footer">
-    
-    <div class="pizza">
-        <a href="formulário/formulário.html" class="element">Feedback</a>
-    </div>
-</footer>
+        formulario.addEventListener("submit", function (evento) {
+            evento.preventDefault();
+            obrigado.hidden = false;
+            formulario.reset();
+        });
+    </script>
 </body>
 </html>
