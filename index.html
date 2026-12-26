@@ -3,62 +3,178 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Feedback | Pizzaria Mais Sabor</title>
+    <title>Pizzaria Mais Sabor</title>
+    <meta name="description" content="Pizzaria Mais Sabor: pizzas artesanais com ingredientes selecionados, em um ambiente acolhedor e familiar.">
     <meta name="theme-color" content="#14171c">
-    <link rel="icon" href="../IMG/logo-removebg-preview.png">
-    <link rel="stylesheet" href="../CSS/style.css">
+    <link rel="icon" href="IMG/logo-removebg-preview.png">
+    <link rel="stylesheet" href="CSS/style.css">
 </head>
 <body>
+
+    <!-- Cabeçalho -->
     <header class="topbar">
         <div class="container">
-            <a class="brand" href="../index.html">
-                <img src="../IMG/logo-removebg-preview.png" alt="Logo da Pizzaria Mais Sabor" width="52" height="52">
+            <a class="brand" href="#inicio">
+                <img src="IMG/logo-removebg-preview.png" alt="Logo da Pizzaria Mais Sabor" width="52" height="52">
                 <span>Mais Sabor</span>
             </a>
             <nav class="menu" aria-label="Navegação principal">
-                <a href="../index.html">← Voltar ao site</a>
+                <a href="#promocoes">Promoções</a>
+                <a href="#cardapio">Cardápio</a>
+                <a href="#sobre">Sobre</a>
+                <a href="#contato">Contato</a>
             </nav>
         </div>
     </header>
 
-    <main class="section">
-        <div class="container">
-            <h1 class="section-title">Seção de feedback</h1>
-            <p class="section-lead">Sua opinião nos ajuda a melhorar. Conte como foi sua experiência.</p>
+    <main>
+        <!-- Destaque -->
+        <section class="hero" id="inicio">
+            <div class="container">
+                <div>
+                    <p class="eyebrow">Pizzaria artesanal</p>
+                    <h1>Mais Sabor</h1>
+                    <p class="tagline">Tradição e inovação em cada fatia</p>
+                    <p class="hero-text">Pizzas de alta qualidade, com ingredientes selecionados e preparo artesanal, em um ambiente acolhedor e familiar.</p>
+                    <div class="actions">
+                        <a class="btn btn-primary" href="#cardapio">Ver cardápio</a>
+                        <a class="btn btn-outline" href="#promocoes">Promoções</a>
+                    </div>
+                </div>
+                <img class="hero-img" src="IMG/casa1.png" alt="Pizza da casa, com cebola, pimentão e presunto" width="225" height="225">
+            </div>
+        </section>
 
-            <form class="form-card" id="feedback">
-                <label for="reclamacao">Você possui uma reclamação?</label>
-                <textarea id="reclamacao" name="reclamacao" placeholder="Digite sua reclamação"></textarea>
+        <!-- Diferenciais -->
+        <section class="features" aria-label="Nossos diferenciais">
+            <div class="container">
+                <div class="feature">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19c0-8 5-13 14-14 0 9-5 14-13 14z"/><path d="M5 19c3-5 6-8 10-10"/></svg>
+                    <h3>Ingredientes selecionados</h3>
+                    <p>Escolhidos com cuidado para garantir sabor e qualidade em cada pizza.</p>
+                </div>
+                <div class="feature">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5c6-3 12-3 18 0L12 21z"/><circle cx="10" cy="9" r="1.2"/><circle cx="14" cy="11" r="1.2"/><circle cx="12" cy="15" r="1"/></svg>
+                    <h3>Preparo artesanal</h3>
+                    <p>Receitas clássicas ao lado de sabores exclusivos, da massa à finalização.</p>
+                </div>
+                <div class="feature">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"/></svg>
+                    <h3>Ambiente familiar</h3>
+                    <p>Espaço acolhedor para encontros entre amigos e refeições em família.</p>
+                </div>
+            </div>
+        </section>
 
-                <label for="experiencia">Teve uma boa experiência ao utilizar nosso site?</label>
-                <textarea id="experiencia" name="experiencia" placeholder="Conte como foi sua experiência"></textarea>
+        <!-- Promoções -->
+        <section class="section section--dark" id="promocoes">
+            <div class="container">
+                <h2 class="section-title">Promoções do dia</h2>
+                <p class="section-lead">Ofertas especiais de hoje.</p>
+                <div class="cards cards--two">
+                    <article class="card card--dark">
+                        <span class="badge">Promoção</span>
+                        <div class="thumb"><img src="IMG/casa1.png" alt="Pizza Mais Sabor" width="225" height="225" loading="lazy"></div>
+                        <h3>A pizza Mais Sabor</h3>
+                        <p>Pizza portuguesa + toque da casa</p>
+                        <span class="price">R$ 32,99</span>
+                    </article>
+                    <article class="card card--dark">
+                        <span class="badge">Promoção</span>
+                        <div class="thumb"><img src="IMG/marg-Photoroom.png" alt="Pizza marguerita" width="318" height="158" loading="lazy"></div>
+                        <h3>Marguerita</h3>
+                        <p>Muçarela, molho de tomate, manjericão</p>
+                        <span class="price">R$ 29,99</span>
+                    </article>
+                </div>
+            </div>
+        </section>
 
-                <label for="recomendacao">Você possui uma recomendação?</label>
-                <textarea id="recomendacao" name="recomendacao" placeholder="Digite sua recomendação"></textarea>
+        <!-- Cardápio -->
+        <section class="section" id="cardapio">
+            <div class="container">
+                <h2 class="section-title">Cardápio</h2>
+                <p class="section-lead">Clássicos tradicionais e opções especiais para todos os gostos.</p>
 
-                <button class="btn btn-primary" type="submit">Enviar</button>
-                <p class="form-thanks" id="obrigado" hidden>Obrigado pelo seu feedback!</p>
-                <p class="form-note">Formulário demonstrativo: as respostas não são enviadas nem salvas.</p>
-            </form>
-        </div>
+                <h3 class="group-title">Pizzas salgadas</h3>
+                <div class="cards">
+                    <article class="card">
+                        <div class="thumb"><img src="IMG/calabresa-Photoroom.png" alt="Pizza de calabresa" width="225" height="225" loading="lazy"></div>
+                        <h3>Calabresa</h3>
+                        <p>Molho de tomate, queijo, calabresa</p>
+                        <span class="price">R$ 35,99</span>
+                    </article>
+                    <article class="card">
+                        <div class="thumb"><img src="IMG/muçarela2-Photoroom.png" alt="Pizza de muçarela" width="225" height="225" loading="lazy"></div>
+                        <h3>Muçarela</h3>
+                        <p>Molho de tomate, queijo, orégano</p>
+                        <span class="price">R$ 35,99</span>
+                    </article>
+                    <article class="card">
+                        <div class="thumb"><img src="IMG/frango2-Photoroom.png" alt="Pizza de frango com catupiry" width="225" height="225" loading="lazy"></div>
+                        <h3>Frango com catupiry</h3>
+                        <p>Molho de tomate, frango, catupiry, massa da casa</p>
+                        <span class="price">R$ 39,99</span>
+                    </article>
+                </div>
+
+                <h3 class="group-title">Pizzas doces</h3>
+                <div class="cards">
+                    <article class="card">
+                        <div class="thumb"><img src="IMG/chocolate-Photoroom.png" alt="Pizza de chocolate com caramelo" width="225" height="225" loading="lazy"></div>
+                        <h3>Chocolate com caramelo</h3>
+                        <span class="price">R$ 49,99</span>
+                    </article>
+                    <article class="card">
+                        <div class="thumb"><img src="IMG/morango1-Photoroom.png" alt="Pizza de Nutella com morango" width="225" height="224" loading="lazy"></div>
+                        <h3>Nutella com morango</h3>
+                        <span class="price">R$ 49,99</span>
+                    </article>
+                    <article class="card">
+                        <div class="thumb"><img src="IMG/banana2-Photoroom.png" alt="Pizza de banana caramelizada" width="225" height="225" loading="lazy"></div>
+                        <h3>Banana caramelizada</h3>
+                        <span class="price">R$ 49,99</span>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sobre -->
+        <section class="section section--dark" id="sobre">
+            <div class="container about">
+                <div>
+                    <h2>Sobre nossa pizzaria</h2>
+                    <p>A Pizzaria Mais Sabor é um restaurante especializado em oferecer pizzas de alta qualidade com ingredientes selecionados e preparo artesanal. A proposta da pizzaria é unir tradição e inovação, trazendo receitas clássicas ao lado de sabores exclusivos que agradam diferentes tipos de clientes.</p>
+                    <p>O ambiente da pizzaria é pensado para ser acolhedor e familiar, ideal tanto para encontros entre amigos quanto para refeições em família. Além das pizzas salgadas tradicionais, como calabresa e mussarela, a casa também oferece opções especiais e pizzas doces, ampliando o cardápio e atendendo a diversos gostos.</p>
+                    <p>Outro diferencial da Pizzaria Mais Sabor é o cuidado com o atendimento e com a experiência do cliente. Desde o preparo da massa até a finalização das pizzas, tudo é feito buscando garantir sabor, qualidade e satisfação para quem visita o estabelecimento.</p>
+                </div>
+                <div class="gallery">
+                    <img src="IMG/pizzaria1.jpeg" alt="Salão da pizzaria" width="225" height="225" loading="lazy">
+                    <img src="IMG/pizzaria2.jpeg" alt="Mesas e ambiente da pizzaria" width="225" height="225" loading="lazy">
+                    <img src="IMG/pizzaria3.jpeg" alt="Área de atendimento da pizzaria" width="275" height="183" loading="lazy">
+                    <img src="IMG/pizzaria4.jpeg" alt="Mesas do salão da pizzaria" width="275" height="183" loading="lazy">
+                </div>
+            </div>
+        </section>
+
+        <!--Contato -->
+        <section class="section section--sand" id="contato">
+            <div class="container">
+                <h2 class="section-title">Nosso contato</h2>
+                <ul class="contact-list">
+                    <li><strong>Telefone</strong> (85) 9837-7837</li>
+                    <li><strong>Instagram</strong> @Pizzaria_Mais-SaborOFC</li>
+                </ul>
+            </div>
+        </section>
     </main>
 
     <footer class="footer">
         <div class="container">
-            <p>© 2026 Pizzaria Mais Sabor · Projeto fictício de estudo.</p>
+            <p>© 2026 Pizzaria Mais Sabor · Projeto fictício de estudo, imagens ilustrativas.</p>
+            <p><a href="formulário/formulário.html">Deixe seu feedback</a></p>
         </div>
     </footer>
 
-    <script>
-        
-        const formulario = document.getElementById("feedback");
-        const obrigado = document.getElementById("obrigado");
-
-        formulario.addEventListener("submit", function (evento) {
-            evento.preventDefault();
-            obrigado.hidden = false;
-            formulario.reset();
-        });
-    </script>
 </body>
 </html>
