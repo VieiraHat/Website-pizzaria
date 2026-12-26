@@ -1,46 +1,64 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Formulário</title>
-    <link rel="stylesheet" href="css/style.css">
+    <title>Feedback | Pizzaria Mais Sabor</title>
+    <meta name="theme-color" content="#14171c">
+    <link rel="icon" href="../IMG/logo-removebg-preview.png">
+    <link rel="stylesheet" href="../CSS/style.css">
 </head>
 <body>
 
-    <header>
-         
-
-         <h1 class="titulo">Seção de feedback</h1>
-        
-        
+    <header class="topbar">
+        <div class="container">
+            <a class="brand" href="../index.html">
+                <img src="../IMG/logo-removebg-preview.png" alt="Logo da Pizzaria Mais Sabor" width="52" height="52">
+                <span>Mais Sabor</span>
+            </a>
+            <nav class="menu" aria-label="Navegação principal">
+                <a href="../index.html">← Voltar ao site</a>
+            </nav>
+        </div>
     </header>
-     
-    <section class="button">
-        <a href="teste1/index.html" id="btn2">Voltar</a>
-   
 
- 
-    </section>
-    <section >
-       
-        <form class="form">
-           <div class="txt">  
-            <label class="txtt">Você possui uma reclamação?</label>
-            <input type="text" name="nome" placeholder="Digite sua reclamação" class="box">
-             <label class="txtt">Teve uma boa experiência ao utilizar nosso site?</label>
-            <input type="text" name="nome" placeholder="Digite sua reclamação" class="box">
-             <label class="txtt">Você possui uma recomendação?</label>
-            <input type="text" name="nome" placeholder="Digite sua reclamação" class="box">
-            
-        
-        
-        
-        <button type="submit" id="btn"> enviar</button>
-     </div>
-        </form>
-     
-    </section>
-    
+    <main class="section">
+        <div class="container">
+            <h1 class="section-title">Seção de feedback</h1>
+            <p class="section-lead">Sua opinião nos ajuda a melhorar. Conte como foi sua experiência.</p>
+
+            <form class="form-card" id="feedback">
+                <label for="reclamacao">Você possui uma reclamação?</label>
+                <textarea id="reclamacao" name="reclamacao" placeholder="Digite sua reclamação"></textarea>
+
+                <label for="experiencia">Teve uma boa experiência ao utilizar nosso site?</label>
+                <textarea id="experiencia" name="experiencia" placeholder="Conte como foi sua experiência"></textarea>
+
+                <label for="recomendacao">Você possui uma recomendação?</label>
+                <textarea id="recomendacao" name="recomendacao" placeholder="Digite sua recomendação"></textarea>
+
+                <button class="btn btn-primary" type="submit">Enviar</button>
+                <p class="form-thanks" id="obrigado" hidden>Obrigado pelo seu feedback!</p>
+                <p class="form-note">Formulário demonstrativo: as respostas não são enviadas nem salvas.</p>
+            </form>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 Pizzaria Mais Sabor · Projeto fictício de estudo.</p>
+        </div>
+    </footer>
+
+    <script>
+        const formulario = document.getElementById("feedback");
+        const obrigado = document.getElementById("obrigado");
+
+        formulario.addEventListener("submit", function (evento) {
+            evento.preventDefault();
+            obrigado.hidden = false;
+            formulario.reset();
+        });
+    </script>
 </body>
 </html>
