@@ -1,43 +1,49 @@
-# Projeto de Site para Pizzaria
+# Website Pizzaria
 
-Site simples de uma pizzaria desenvolvido como projeto de estudo para praticar conceitos básicos de HTML e CSS.
+Site de uma pizzaria fictícia, desenvolvido como projeto de estudo de HTML e CSS. O foco é praticar layout, organização de código e design simples e profissional.
 
-## Objetivo
+🔗 **[Ver o site online](https://vieirahat.github.io/Website-pizzaria/)**
 
-Aplicar conhecimentos de desenvolvimento web em um projeto próximo de um cenário real, explorando a criação de interfaces simples, organizadas e amigáveis ao usuário.
+## O que tem no site
 
-## Funcionalidades
+- Destaque inicial com chamada para o cardápio
+- Faixa de diferenciais da pizzaria
+- Promoções do dia e cardápio (pizzas salgadas e doces)
+- Seção "Sobre" com galeria de fotos
+- Contato e página de feedback (formulário demonstrativo, sem envio de dados)
+- Layout responsivo: funciona no computador e no celular
 
-- Página inicial da pizzaria
-- Área de contato
-- Área de feedback dos clientes
-- Interface intuitiva e de fácil navegação
+## Estrutura
 
-## Tecnologias Utilizadas
+```
+index.html              página principal
+CSS/style.css           estilos de todas as páginas
+IMG/                    imagens do site
+bebas_neue/             fonte dos títulos (licença SIL OFL)
+formulário/             página de feedback
+```
 
-- HTML5
-- CSS3
+## Tecnologias
 
-## Status do Projeto
-
-🚧 Em desenvolvimento
-
-O projeto está parcialmente concluído e poderá receber novas funcionalidades e melhorias visuais no futuro.
+- HTML5 semântico
+- CSS3 (variáveis, Grid, Flexbox e media queries)
+- Um pequeno trecho de JavaScript, apenas na página de feedback
 
 ## Aprendizados
 
-Durante o desenvolvimento deste projeto foram praticados conceitos como:
+- Organização do CSS por seções e uso de variáveis de cor
+- Layout responsivo sem frameworks
+- Acessibilidade básica: textos alternativos, contraste e foco por teclado
+- Prática das Heurísticas
 
-- Estruturação de páginas com HTML
-- Estilização com CSS
-- Organização de layouts
-- Boas práticas básicas de desenvolvimento web
+## Evolução do projeto
 
+- **Versão 1:** primeira versão do site, feita com HTML e CSS básicos.
+- **Versão 2 (dezembro de 2026):** novo layout, mais simples e profissional, com página inicial reorganizada, um único CSS para as duas páginas e layout responsivo refeito com auxílio de IA (Apenas redesign, não projeto completo).
 
+## Observações
 
-## Demonstração
-
-[Acessar o site](https://vieirahat.github.io/Website-pizzaria/)
+Projeto fictício, feito apenas para estudo. As imagens são ilustrativas.
 
 ## Autor
 
