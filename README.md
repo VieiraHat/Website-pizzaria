@@ -15,8 +15,8 @@ Site de uma pizzaria fictícia, a **Mais Sabor**, desenvolvido para praticar HTM
 
 <div align="center">
 
-<img src="docs/preview-desktop.jpg" width="68%" alt="Página inicial do site no computador" />
-<img src="docs/preview-mobile.jpg" width="22%" alt="Página inicial do site no celular" />
+<img src="Docs/preview-desktop.jpg" width="68%" alt="Página inicial do site no computador" />
+<img src="Docs/preview-mobile.jpg" width="22%" alt="Página inicial do site no celular" />
 
 </div>
 
